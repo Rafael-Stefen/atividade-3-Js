@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONG Esperança - Projetos</title>
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header>
+    <h1>ONG Esperança</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Nossos Projetos</h2>
+    <p>Conheça algumas das iniciativas que fazem a diferença nas comunidades apoiadas pela ONG Esperança.</p>
+
+    <div class="filtros" role="toolbar" aria-label="Filtrar projetos por status">
+      <button class="chip is-active" data-filter="todos" aria-pressed="true" type="button">Todos</button>
+      <button class="chip" data-filter="andamento" aria-pressed="false" type="button">Em andamento</button>
+      <button class="chip" data-filter="concluido" aria-pressed="false" type="button">Concluídos</button>
+    </div>
+
+    <section aria-labelledby="em-andamento">
+      <h3 id="em-andamento">Projetos em andamento</h3>
+
+      <div class="cards" role="list">
+        <article class="card" role="listitem" data-status="andamento">
+          <h4>Cozinha Solidária</h4>
+          <p>Produção e entrega de refeições balanceadas para famílias em situação de vulnerabilidade.</p>
+          <ul>
+            <li><strong>Meta:</strong> 2.000 refeições/mês</li>
+            <li><strong>Beneficiários:</strong> 300 pessoas</li>
+            <li><strong>Status:</strong> Em andamento</li>
+          </ul>
+        </article>
+
+        <article class="card" role="listitem" data-status="andamento">
+          <h4>Trilha do Futuro</h4>
+          <p>Aulas de reforço escolar e letramento digital para adolescentes de comunidades locais.</p>
+          <ul>
+            <li><strong>Meta:</strong> 120 alunos/semestre</li>
+            <li><strong>Beneficiários:</strong> jovens de 12 a 17 anos</li>
+            <li><strong>Status:</strong> Em andamento</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="concluidos">
+      <h3 id="concluidos">Projetos concluídos</h3>
+
+      <div class="cards" role="list">
+        <article class="card" role="listitem" data-status="concluido">
+          <h4>Olhar Atento</h4>
+          <p>Mutirão de saúde ocular com triagem e doação de óculos para a comunidade.</p>
+          <ul>
+            <li><strong>Atendimentos realizados:</strong> 540</li>
+            <li><strong>Óculos doados:</strong> 210</li>
+            <li><strong>Status:</strong> Concluído</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <time datetime="2025">2025</time> ONG Esperança — Todos os direitos reservados.</p>
+  </footer>
+  <script src="assets/js/filtro.js"></script>
+</body>
+</html>
